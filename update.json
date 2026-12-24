@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "手書きアニメーションを学習済み方式で正確に、曜日にも手書き、ウィジェットサイズ統一と天気情報追加"
+  "notes": "ウィジェットの切り替わりをゆっくりクロスフェードに"
 }
