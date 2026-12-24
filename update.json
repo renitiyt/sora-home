@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "スリープ解除時も手書きアニメーション、ロック画面を表示しない、切り替え時の前の見出しを固定"
+  "notes": "曜日の手書きアニメーションを普段の文字と同じ質感に"
 }
