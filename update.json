@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "ウィジェットの切り替わりをゆっくりクロスフェードに"
+  "notes": "スリープ解除時も手書きアニメーション、ロック画面を表示しない、切り替え時の前の見出しを固定"
 }
