@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "時計と曜日の間隔をより短く、ウィジェットをWRC/F1風UIに"
+  "notes": "天気の場所を端末の位置情報で選択可能に、見出しは地名をNorthwellで表示"
 }
