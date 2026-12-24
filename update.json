@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "天気・ニュース・Todoウィジェット、文字間隔、設定反映とプレビューフォントの修正"
+  "notes": "スライドショー・背景画像・ウィジェット取得・設定反映の不具合修正"
 }
