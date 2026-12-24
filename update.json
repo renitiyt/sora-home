@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "天気の位置情報と地名見出し、アップデートのキャッシュ対策と失敗理由表示"
+  "notes": "時刻指定でスリープ／起動（ユーザー補助で消灯）"
 }
