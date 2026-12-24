@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "ウィジェットの間隔を広く、アップデート確認をGitHub API経由に"
+  "notes": "ファイル共有の仲介（専用QR・端末一覧・直接転送）、ウィジェット1つ表示で自動切替、見出し手書きアニメーション"
 }
