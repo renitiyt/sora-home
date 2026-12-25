@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "充電アニメーションと行事の日の文字表示"
+  "notes": "行事の文字を大きく離して表示、充電アニメーションを大きく"
 }
