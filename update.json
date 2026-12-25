@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "地球背景を追加（実際の太陽位置で朝昼夕夜が変わる）、アップデート通知をホームに表示"
+  "notes": "地球背景のぼやけを解消し、街の明かりを霧状に発光"
 }
