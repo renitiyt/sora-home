@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "曜日の手書きアニメーションを普段の文字と同じ質感に"
+  "notes": "起床時のウィジェット表示と手書きアニメーションの点検修正"
 }
