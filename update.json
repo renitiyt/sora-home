@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
+  "versionCode": 25,
+  "versionName": "3.4",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "v3.1の状態に戻した版（地球スタイルあり、Mutao常駐・音声会話なし）"
+  "notes": "Windowsのサウンド受信（SoraSound連携・低遅延PCM）、ファイル共有を削除"
 }
