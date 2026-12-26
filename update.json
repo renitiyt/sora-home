@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
+  "versionCode": 26,
+  "versionName": "3.5",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "Windowsのサウンド受信（SoraSound連携・低遅延PCM）、ファイル共有を削除"
+  "notes": "設定QRが出ない問題を修正"
 }
