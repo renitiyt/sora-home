@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 24,
+  "versionName": "3.3",
   "apkB64Url": "https://raw.githubusercontent.com/renitiyt/sora-home/main/SoraHome.apk.b64",
-  "notes": "地球背景の軽量化・街明かりの日の出日の入り連動・朝昼夕夜プレビュー・地球ノイズ設定・鮮明化"
+  "notes": "v3.1の状態に戻した版（地球スタイルあり、Mutao常駐・音声会話なし）"
 }
